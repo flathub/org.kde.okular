@@ -35,8 +35,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/gnustep/tools-make/archive/make-2_9_3.tar.gz",
-                    "sha256": "aad12caecb0398b099f3b8b0282cecc3f01a9f371200641b2e1e535ae6ee2543",
+                    "url": "https://github.com/gnustep/tools-make/archive/make-2_9_4.tar.gz",
+                    "sha256": "0c523b3c6e2db4520e35248efcd81b58097ac160099afade63189cb37f50ffac",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1220,
@@ -51,18 +51,14 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/gnustep/libs-base/archive/refs/tags/base-1_31_1.tar.gz",
-                    "sha256": "612e4415efc486c9e7017b00b28b0e122dc739d29b8e5d57ce79bf1a86a9862b",
+                    "url": "https://github.com/gnustep/libs-base/archive/refs/tags/base-1_32_0.tar.gz",
+                    "sha256": "01a2748b297971ae662decf8244913db339d6d396e0ad6e177e4aa80134059cc",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 9105,
                         "stable-only": true,
                         "url-template": "https://github.com/gnustep/libs-base/archive/refs/tags/base-$version.tar.gz"
                     }
-                },
-                {
-                    "type": "patch",
-                    "path": "gnustep-base-fix_GCC15.patch"
                 }
             ]
         },
