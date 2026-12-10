@@ -220,8 +220,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/ghostscript-10.08.0.tar.gz",
-                    "sha256": "caf199e3f233f1290b27d0972d636f66c303355f2353309b7bfddf1edda06b3d",
+                    "url": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/ghostscript-10.08.1.tar.gz",
+                    "sha256": "a5e504299d3a605b86d7306d73f8be37a4531a492de2bccc22f4c3ff3b1c6594",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1157,
@@ -287,8 +287,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://poppler.freedesktop.org/poppler-26.11.0.tar.xz",
-                    "sha256": "41c32680160addf5a8dd7a830e4869c01e9f6bee1abb91e44fabd1ba9d7828fb",
+                    "url": "https://poppler.freedesktop.org/poppler-26.12.0.tar.xz",
+                    "sha256": "1c15f3b4ce790e30bc3c4d32d98efb068a4d48701820ea377d257ced083be024",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 3686,
@@ -352,8 +352,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkexiv2-26.08.3.tar.xz",
-                    "sha256": "7f4a9daa7bc050d8350ee4d5feb207121e31988de0c9883478d9fbde55bed927",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkexiv2-26.12.0.tar.xz",
+                    "sha256": "538b1c48faa05aa0c2d5775c95e39399963f7f76e4109396302aa49ef9414b95",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -374,8 +374,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kdegraphics-mobipocket-26.08.3.tar.xz",
-                    "sha256": "ea5d978c66332fd377f97d683b4c3902133f22b7aec586fcc9e810307f2f1f38",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kdegraphics-mobipocket-26.12.0.tar.xz",
+                    "sha256": "862137f40ac3daef29fb3cd83065373b70cb55aa42c3153a5b95aeaa4ac8daf7",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -470,8 +470,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/okular-26.08.3.tar.xz",
-                    "sha256": "8db527297b4e6aa17b3063739f8e1a4fe206691428ffc4ff544053e111187412",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/okular-26.12.0.tar.xz",
+                    "sha256": "f082e32237f241631ff57e0bda49892450dea4d12f0ab305f5bee19f58243e0c",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "anitya",
